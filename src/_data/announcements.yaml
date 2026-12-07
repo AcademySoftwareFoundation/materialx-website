@@ -3,6 +3,14 @@
 # A release announcement has a version and a summary, with the link to its
 # release page generated from the version.  Any other announcement has text.
 
+- date: 2026-12-02
+  version: "1.39.6"
+  summary: >-
+    This version adds formal mathematical foundations to the specification of the MaterialX Physically Based Shading Nodes,
+    upgrades OpenPBR Surface to v1.1.2,
+    aligns MaterialX with the ASWF Color Interop Forum recommendation,
+    and much more.
+
 - date: 2026-05-22
   version: "1.39.5"
   summary: >-
